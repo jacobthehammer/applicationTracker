@@ -1,0 +1,6 @@
+com/hemmerich/applicationTracker/view/ApplicationDialog.class
+com/hemmerich/applicationTracker/view/DetailView.class
+com/hemmerich/applicationTracker/controller/ApplicationTracker.class
+com/hemmerich/applicationTracker/model/Application.class
+com/hemmerich/applicationTracker/model/Event.class
+com/hemmerich/applicationTracker/view/MainApplication.class

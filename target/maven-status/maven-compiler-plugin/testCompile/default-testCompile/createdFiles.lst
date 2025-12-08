@@ -1,0 +1,4 @@
+com/hemmerich/applicationTracker/IntegrationTest.class
+com/hemmerich/applicationTracker/model/ApplicationTest.class
+com/hemmerich/applicationTracker/controller/ApplicationTrackerTest.class
+com/hemmerich/applicationTracker/view/GUITest.class
